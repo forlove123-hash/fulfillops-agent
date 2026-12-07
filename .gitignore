@@ -1,0 +1,68 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.pytest_tmp/
+.pycache_test/
+.mypy_cache/
+.ruff_cache/
+.deepeval/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env.docker
+.env.*.local
+
+# Local assistant/editor state
+.claude/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.ops-contract/
+frontend/.vite/
+frontend/.cache/
+playwright-report/
+test-results/
+
+# Runtime data generated locally
+storage/
+.run/
+pgdata/
+postgres_data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.duckdb
+
+# Local Windows launch helpers
+start_windows.cmd
+stop_windows.cmd
+
+# Legacy local bootstrap scripts
+scripts/ensure_mysql_database.py
+
+# Local server logs
+logs/
+backend-*.out
+backend-*.err
+backend-*.log
+frontend-vite-*.out
+frontend-vite-*.err
+frontend/frontend-dev.*.log
+frontend/frontend-dev.stdout.log
+frontend/frontend-dev.stderr.log
